@@ -6,6 +6,10 @@ The plugin includes a number of presets as well as providing the ability to comp
 
 To install just place the `ch_trees` folder into the blender plugins directory, restart blender and enable the plugin in the blender application User Preferences.
 
+The parameter customiser provides the ability to customise all parameters, though can look a little daunting:
+
+[![The customizer interface](https://i.imgur.com/LO0i7SM.jpg)](https://i.imgur.com/AcxtG58.jpg)
+
 Descriptions ~~and visual examples~~ of the behaviour of all parameters can be found on the following pages:
 * [[Tree Parameters]]
 * [[Branch Parameters]]
