@@ -1,1 +1,39 @@
- 
+ **Tree Shape** - Controls shape of the tree by altering the first level branch length. Custom uses the envelope defined by the pruning parameters to control the tree shape directly rather than through pruning
+
+**Level Count** - Number of levels of branching, typically 3 or 4
+
+&nbsp;
+
+**Prune Ratio** - Fractional amount by which the effect of pruning is applied
+
+**Prune Width** - Width of the pruning envelope as a fraction of its height (the maximum height of the tree)
+
+**Prune Width Peak** - The fractional distance from the bottom of the pruning up at which the peak width occurs
+
+**Prune Power (low)** - The curvature of the lower section of the pruning envelope. < 1 results in a convex shape, > 1 in concave
+
+**Prune Power (high)** - The curvature of the upper section of the pruning envelope. < 1 results in a convex shape, > 1 in concave
+
+&nbsp;
+
+**Trunk Splits** - Number of splits at base height on trunk, if negative then the number of splits will be randomly chosen up to a maximum of |base splits|
+
+**Trunk Flare** - How much the radius at the base of the trunk increases
+
+&nbsp;
+
+**Height** - Scale of the entire tree
+
+**Height variation** - Maximum variation in size of the entire tree
+
+&nbsp;
+
+**Tropism** - Influence upon the growth direction of the tree in the x, y and z directions, the z element only applies to branches in the second level and above. Useful for simulating the effects of gravity, sunlight and wind
+
+&nbsp;
+
+**Branch Thickness Ratio** - Ratio of the stem length to radius
+
+**Branch Thickness Ratio Power** - How drastically the branch radius is reduced between branching levels
+
+&nbsp;
