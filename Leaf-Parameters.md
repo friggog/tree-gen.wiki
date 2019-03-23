@@ -25,6 +25,6 @@
  - Orange
  - Magnolia
 
-**Blossom Rate** - Fractional rate at which blossom occurs relative to leaves (eg, .4 = 40% of the time a leaf is generated a blossom will be as well)
+**Blossom Rate** - Fractional rate at which blossom occurs relative to leaves (eg, .4 = 40% of generated leaves are blossom instead)
 
 **Blossom Scale** - Overall blossom scale
