@@ -10,7 +10,7 @@ The parameter customiser provides the ability to customise all parameters, thoug
 
 [![The customizer interface](https://i.imgur.com/LO0i7SM.jpg)](https://i.imgur.com/AcxtG58.jpg)
 
-Descriptions ~~and visual examples~~ of the behaviour of all parameters can be found on the following pages:
+Descriptions (and some visual examples) of the behaviour of all parameters can be found on the following pages:
 * [[Tree Parameters]]
 * [[Branch Parameters]]
 * [[Leaf Parameters]]
