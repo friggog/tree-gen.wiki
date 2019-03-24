@@ -1,5 +1,5 @@
 ### Number
-The maximum number of child branches at a given level on each parent branch. The first level parameter indicates the number of trunks coming from the floor, positioned in a rough circle facing outwards (see bamboo)
+The maximum number of child branches at a given level on each parent branch. The first level parameter indicates the number of trunks coming from the floor, positioned in a rough circle facing outwards (see bamboo). If <0 then all branches will be placed in a 'fan' at the end of the parent stem.
 
 ### Length
 The length of branches at a given level as a fraction of their parent branch’s length
