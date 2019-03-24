@@ -16,7 +16,9 @@ Controls the distribution of branches along their parent stem. 0 indicates fully
 ![Branching types](https://i.imgur.com/AtYWTgO.png)
 
 ### Taper
-Controls the tapering of the radius of each branch along its length. If < 1 then the branch tapers to that fraction of its base radius at its end, so a value 1 results in conical tapering. If =2 the radius remains uniform until the end of the stem where the branch is rounded off in a hemisphere, fractional values between 1 and 2 interpolate between conical tapering and this rounded end. Values > 2 result in periodic tapering with a maximum variation in radius equal to the value − 2 of the base radius - so a value of 3 results in a series of adjacent spheres (see palm trunk)
+Controls the tapering of the radius of each branch along its length. If < 1 then the branch tapers to that fraction of its base radius at its end, so a value 1 results in conical tapering. If =2 the radius remains uniform until the end of the stem where the branch is rounded off in a hemisphere, fractional values between 1 and 2 interpolate between conical tapering and this rounded end. Values > 2 result in periodic tapering with a maximum variation in radius equal to the value − 2 of the base radius - so a value of 3 results in a series of adjacent spheres. The image below shows taper values 0, 0.5, 1, 1.5, 2, 2.2, 3 from left to right.
+
+![Taper examples](https://i.imgur.com/DGj7jkQ.png)
 
 ### Radius Modifier
 Override for altering the base radius of branches at a specific level, avoid using this if possible as it will often lead to unnatural branching appearance.
