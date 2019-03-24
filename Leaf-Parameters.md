@@ -1,5 +1,5 @@
 ### Leaf Count
-Number of leaves or blossom on each of the deepest level of branches
+Number of leaves or blossom on each of the deepest level of branches. If <0 then all the leaves will be placed in a 'fan' at the end of the stem (see fan palm).
 
 ### Leaf Shape
 Predefined leaf shapes, rectangle is easiest if wishing to use an image texture
