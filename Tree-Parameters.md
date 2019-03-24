@@ -52,7 +52,9 @@ Maximum variation in size of the entire tree
 &nbsp;
 
 ### Tropism
-Influence upon the growth direction of the tree in the x, y and z directions, the z element only applies to branches in the second level and above. Useful for simulating the effects of gravity, sunlight and wind
+Influence upon the growth direction of the tree in the x, y and z directions, the z element only applies to branches in the second level and above. Useful for simulating the effects of gravity, sunlight and wind. The image below shows the Silver Birch preset generated with 0 tropism in all directions, negative vertical tropism (gravity) and both vertical and lateral tropism (gravity + wind).
+
+![Tropism examples](https://i.imgur.com/SnUwPSv.png)
 
 &nbsp;
 
