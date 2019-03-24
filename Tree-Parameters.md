@@ -42,7 +42,9 @@ The curvature of the upper section of the pruning envelope. < 1 results in a con
 Number of splits at base height on trunk, if negative then the number of splits will be a random number from 0 up to this value.
 
 ### Trunk Flare
-How much the radius at the base of the trunk increases.
+How much the radius at the base of the trunk increases as a fraction of the trunk radius. The image below shows trunk with flare 0 and 0.6.
+
+![Trunk flare example](https://i.imgur.com/GlYuq2l.png)
 
 &nbsp;
 
