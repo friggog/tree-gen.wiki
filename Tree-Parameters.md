@@ -11,10 +11,13 @@ Controls the shape of the tree by altering the first level branch length. Custom
 * Tend Flame
 
 These are shown in the same order in the image below, with all other parameters kept constant.
+
 ![Tree Shapes](https://i.imgur.com/b6XkmFW.png)
 
 ### Level Count
-Number of levels of branching, typically 3 or 4.
+Number of levels of branching, typically 3 or 4. The image below shows the aspen for branching levels 1, 2 and 3. It is often useful when designing a new tree to start with branching level 1 and design each level incrementally.
+
+![Level count](https://i.imgur.com/2U4ayjP.png)
 
 &nbsp;
 
