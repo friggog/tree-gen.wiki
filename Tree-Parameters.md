@@ -14,40 +14,40 @@ These are shown in the same order in the image below, with all other parameters 
 ![Tree Shapes](https://i.imgur.com/b6XkmFW.png)
 
 ### Level Count
-Number of levels of branching, typically 3 or 4
+Number of levels of branching, typically 3 or 4.
 
 &nbsp;
 
 ### Prune Ratio
-Fractional amount by which the effect of pruning is applied
+Fractional amount by which the effect of pruning is applied.
 
 ### Prune Width
-Width of the pruning envelope as a fraction of its height (the maximum height of the tree)
+Width of the pruning envelope as a fraction of its height (the maximum height of the tree).
 
 ### Prune Width Peak
-The fractional distance from the bottom of the pruning up at which the peak width occurs
+The fractional distance from the bottom of the pruning up at which the peak width occurs.
 
 ### Prune Power (low)
-The curvature of the lower section of the pruning envelope. < 1 results in a convex shape, > 1 in concave
+The curvature of the lower section of the pruning envelope. < 1 results in a convex shape, > 1 in concave.
 
 ### Prune Power (high)
-The curvature of the upper section of the pruning envelope. < 1 results in a convex shape, > 1 in concave
+The curvature of the upper section of the pruning envelope. < 1 results in a convex shape, > 1 in concave.
 
 &nbsp;
 
 ### Trunk Splits
-Number of splits at base height on trunk, if negative then the number of splits will be randomly chosen up to a maximum of |base splits|
+Number of splits at base height on trunk, if negative then the number of splits will be a random number from 0 up to this value.
 
 ### Trunk Flare
-How much the radius at the base of the trunk increases
+How much the radius at the base of the trunk increases.
 
 &nbsp;
 
 ### Height
-Scale of the entire tree
+Scale of the entire tree.
 
 ### Height variation
-Maximum variation in size of the entire tree
+Maximum variation in size of the entire tree.
 
 &nbsp;
 
@@ -59,7 +59,7 @@ Influence upon the growth direction of the tree in the x, y and z directions, th
 &nbsp;
 
 ### Branch Thickness Ratio
-Ratio of the stem length to radius
+Ratio of the stem length to radius.
 
 ### Branch Thickness Ratio Power
-How drastically the branch radius is reduced between branching levels
+How drastically the branch radius is reduced between branching levels.
