@@ -2,7 +2,7 @@
 Number of leaves or blossom on each of the deepest level of branches. If <0 then all the leaves will be placed in a 'fan' at the end of the stem (see fan palm).
 
 ### Leaf Shape
-Which predefined leaf shape to use, there are 8 complex leaf shapes (shown from left to right in the image below) as well as basic rectangular (useful when using image textures) and triangular options.
+Which predefined leaf shape to use, there are 8 complex leaf shapes (shown from left to right in the image below) as well as basic rectangular (useful when using image textures) and triangular options (good for palm leaves).
 * Elliptic
 * Ovate
 * Linear
