@@ -16,3 +16,5 @@ Descriptions (and some visual examples) of the behaviour of all parameters can b
 * [[Leaf Parameters]]
 
 Descriptions of the utilities can be found on this page: [[Utilities]].
+
+Example renders can be found on this page: [[Examples]].
