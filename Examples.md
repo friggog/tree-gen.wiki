@@ -18,3 +18,4 @@
 ![tupelo_a](https://i.imgur.com/xvminu9.png)
 ![willow_w](https://i.imgur.com/aWcbehD.png)
 ![willow_s](https://i.imgur.com/aWqbsfP.png)
+![trained](https://i.imgur.com/YATWZVV.png)
